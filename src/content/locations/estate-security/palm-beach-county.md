@@ -3,15 +3,15 @@ title: Estate Security and Safe Room Lead Generation in Palm Beach County
 label: Palm Beach County
 industry: estate-security
 region: Palm Beach County, Florida
-summary: "Discreet lead generation for estate security and safe room firms serving Palm Beach County's high-value homes. Built for AI search and referral partners."
-answer: "Palm Beach County ranked first in the US for net income gained from domestic moves between 2019 and 2023, per IRS data. Perseverant Digital helps local estate security firms, safe room builders and hardening specialists show up when these households, and their architects, builders and estate managers, search or ask AI. We measure success in booked assessments."
+summary: "Discreet lead generation for estate security and safe room firms serving Palm Beach County homes. Built for AI search and referral partners."
+answer: "Palm Beach County ranked first in the US for net income gained from domestic moves between 2019 and 2023, per IRS data. We help estate security firms, safe room builders and hardening specialists there show up when these households, and their architects, builders and estate managers, search or ask AI. We measure success in booked assessments."
 status: active
-updated: 2026-10-14
+updated: 2026-12-29
 faqs:
   - q: Do you work with more than one security firm in Palm Beach County?
-    a: We keep this market small on purpose. We work with a limited number of non-competing firms per area, so the content and referral relationships we build serve the firm we build them for.
+    a: We don't plan to take on competing firms in the same area. The content and referral relationships we build should serve the firm we build them for. If we already work with a competitor of yours, we'll tell you on the first call.
   - q: Which towns does this page cover?
-    a: All of Palm Beach County, including Palm Beach, West Palm Beach, Jupiter, Palm Beach Gardens, Wellington, Delray Beach and Boca Raton. We build separate answer pages for the towns where your clients actually live.
+    a: All of Palm Beach County, including Palm Beach, West Palm Beach, Jupiter, Palm Beach Gardens, Wellington, Delray Beach and Boca Raton. We can build separate answer pages for the towns where your clients live.
 ---
 
 ## A market of new arrivals

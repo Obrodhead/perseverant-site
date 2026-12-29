@@ -2,7 +2,7 @@
 title: Lead Generation for Law Firms
 label: Law firms
 summary: Lead generation for personal injury, estate planning, family law and mass tort firms, from AI search and SEO to intake automation.
-answer: Law firm lead generation works when every channel feeds a fast intake process. We get your firm cited in AI answers and Google for the questions potential clients ask, run paid campaigns and estate planning seminars that bring in qualified cases, and automate intake follow-up so no inquiry waits while a competitor calls back first.
+answer: Law firm lead generation works when every channel feeds a fast intake process. We help your firm show up accurately in AI answers and Google for the questions potential clients ask, run paid campaigns and estate planning seminars, and automate intake follow-up so inquiries aren't left waiting while another firm calls back.
 examples:
   - Personal injury
   - Estate planning
@@ -12,7 +12,7 @@ examples:
 services: [ai-search-visibility, seo, seminar-webinar-campaigns, marketing-automation]
 order: 1
 status: active
-updated: 2026-11-18
+updated: 2026-12-29
 faqs:
   - q: How do people choose a lawyer today?
     a: Many start with a search or an AI assistant, check reviews, and contact more than one firm. The firm that answers their question clearly and responds first often wins the consultation.
@@ -24,7 +24,7 @@ faqs:
 
 Someone who needs a lawyer is often stressed and short on time. They search, read reviews, ask an AI
 assistant and contact more than one firm. The firm that explains things plainly and calls back first
-usually gets the conversation. Good marketing makes that easy. Good intake keeps up with it.
+has a better chance at the conversation. Good marketing makes that easy. Good intake keeps up with it.
 
 ## More people ask AI before they call
 
@@ -37,11 +37,11 @@ An assistant can only describe your firm from what it can read: attorney bios, p
 reviews and profiles. When those are thin or inconsistent, it fills the gap with a guess, or with the
 firm across town.
 
-## Most cases are lost at the phone
+## Many calls never reach a person
 
 In a secret-shopper test of 500 firms, Clio found 48% could not be reached by phone, and only 33% of
 firms contacted by email responded ([Clio, March 24, 2025](https://www.clio.com/uk/guides/client-intake-legal-trends/)).
-No campaign fixes that. The cheapest new case is often the one already calling.
+No campaign fixes that. Before buying more inquiries, make sure someone answers the ones you have.
 
 ## The rules shape the work
 
@@ -57,4 +57,4 @@ We draft for your review and never promise outcomes. This is not legal advice.
 - **Attorney bio pages** that show up accurately when a prospect searches a name.
 - **Local SEO** for every office, with reviews and profiles that agree with your site.
 - **Estate planning seminars and webinars** that let prospects meet an attorney before booking.
-- **Intake follow-up** that answers every form and call within minutes, with a person on the line.
+- **Intake follow-up** built to answer forms and missed calls within minutes and hand off to a person.

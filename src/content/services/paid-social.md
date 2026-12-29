@@ -8,7 +8,7 @@ label: Paid social
 stage: reach
 pairsWith: [seminar-webinar-campaigns, marketing-automation, ai-search-visibility]
 status: active
-updated: 2026-11-18
+updated: 2026-12-29
 deliverables:
   - One offer worth raising a hand for, chosen with you
   - Ad creative and copy written in your voice
@@ -16,10 +16,10 @@ deliverables:
   - Tracking from ad click to booked and held appointment
   - Weekly adjustments and plain-language reporting
 faqs:
-  - q: Do Meta ads work for high-ticket services?
+  - q: Do Meta ads work for services people research carefully?
     a: They can, when the offer gives people a real reason to raise a hand, like a consultation, an estimate or an educational event. Results depend on the offer, the follow-up and accurate tracking, which is why we build all three together.
   - q: Should we run ads before our website and reviews are in good shape?
-    a: Usually not for long. Ads send people to look you up, and what they find decides whether they book. Fixing the site, profile and reviews first makes every ad dollar work harder.
+    a: Usually not for long. Ads send people to look you up, and what they find decides whether they book. Fixing the site, profile and reviews first gives every ad dollar a better chance.
   - q: What should I measure besides cost per lead?
     a: Booked appointments, appointments held and closed revenue. A cheap lead that never shows up costs more than an expensive one who becomes a client. We track the full path so budget moves toward what produces revenue.
 ---

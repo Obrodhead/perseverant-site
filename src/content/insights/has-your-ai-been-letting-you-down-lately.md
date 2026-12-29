@@ -3,6 +3,7 @@ title: Has your AI been letting you down lately? You're not alone
 description: Why AI answers feel worse, what the research says about hallucinations and model collapse, and how businesses can give AI better information.
 answer: Usually the AI isn't broken. It's underfed. Inside a chat, a thin prompt forces the model to guess. Across the web, more AI-written text and less original human writing gives future models less to learn from. Both gaps get filled with confident errors. The fix is the same in both places, specific and verified human knowledge, starting with what's published about your business.
 published: 2026-10-15
+updated: 2026-12-29
 featured: true
 tags: [AI search, hallucinations, content strategy]
 faqs:
@@ -66,11 +67,9 @@ Two recent studies from Searchable, a company that sells AI visibility tools, gi
 
 The pattern is the point. The less a business has published about itself, the more an AI assistant guesses about it.
 
-## The question nobody is answering: if I use AI to write my website, will AI trust my business less?
+## If I use AI to write my website, will AI trust my business less?
 
-This is what owners keep asking, usually in some version of "Will Google punish me for using ChatGPT?" Most answers either say "AI content is fine" or "AI content is dangerous" and stop there.
-
-The direct answer is no, AI assistants don't penalize your business for using AI to write. Google said in February 2023 that it rewards helpful, high-quality content however it is produced, judged through its experience, expertise, authoritativeness and trust guidelines (often shortened to E-E-A-T). Using AI mainly to game rankings breaks its spam policies. Using it as a writing tool doesn't.
+We found no evidence that AI assistants penalize a business for using AI to write. Google said in February 2023 that it rewards helpful, high-quality content however it is produced, judged through its experience, expertise, authoritativeness and trust guidelines (often shortened to E-E-A-T). Using AI mainly to game rankings breaks its spam policies. Using it as a writing tool doesn't.
 
 The real risk is sameness. An AI draft is built from what's already common, so it tends to say what every competitor says. "We provide personalized service." "We're committed to excellence." Those lines don't hurt you. They just don't teach anyone, human or machine, anything specific about you. With nothing distinctive to cite, an assistant either guesses or recommends someone who gave it more to work with.
 

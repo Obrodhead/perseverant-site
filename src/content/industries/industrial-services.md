@@ -13,7 +13,7 @@ examples:
 services: [ai-search-visibility, seo, seminar-webinar-campaigns, marketing-automation, paid-social, custom-tools]
 order: 3.5
 status: active
-updated: 2026-10-20
+updated: 2026-12-29
 faqs:
   - q: How is industrial lead generation different from home improvement?
     a: The buyer is a maintenance manager, reliability engineer or procurement team, not a homeowner. Several people weigh in, approved-vendor lists and site safety rules apply, and much of the work is scheduled around planned outages. The follow-up calendar matters as much as the first inquiry.
@@ -50,4 +50,4 @@ doesn't stall between desks.
 - **Case documentation** that shows the method, standard and asset, published only with permission.
 - **Technical webinars and lunch-and-learns** for maintenance and reliability teams.
 - **LinkedIn campaigns** aimed at plant roles in the regions you serve.
-- **Follow-up timed to outage planning**, so planned work is on your calendar before the schedule is set.
+- **Follow-up timed to outage planning**, so you're in touch before the schedule is set.

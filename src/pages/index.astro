@@ -46,7 +46,7 @@ const rings = RADII.map((r, i) => {
   return { i, w, edge: arc(cx, r, RY[i]), band: arc(cx, r - 1.4 - w / 2, RY[i]) };
 });
 ---
-<Base title={site.name} description={site.description} schema={schema}>
+<Base title={site.name} description={site.metaDescription} schema={schema}>
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-copy">
@@ -54,7 +54,7 @@ const rings = RADII.map((r, i) => {
       <h1>Be understood before you're chosen</h1>
       <p class="lede">
         Your next client is asking ChatGPT, Claude, Perplexity and Google who to trust.
-        We make sure the answer describes you the way you'd describe yourself, then turn that interest into booked appointments.
+        We help those answers describe you the way you'd describe yourself, then work to turn that interest into booked appointments.
       </p>
       <div class="hero-actions">
         <a class="btn btn-primary" href={site.bookingUrl || '/contact/'}>{site.bookingUrl ? 'Book a call' : 'Get in touch'}</a>
@@ -95,7 +95,7 @@ const rings = RADII.map((r, i) => {
       <div class="section-head">
         <p class="eyebrow">Industries</p>
         <h2>Understood before the first call.</h2>
-        <p>Your clients research carefully before they reach out. We focus on industries where being understood early, and following up like a person, pays off for years.</p>
+        <p>Your clients research carefully before they reach out. We focus on industries where being understood early, and following up like a person, matters most.</p>
       </div>
       <ul class="service-grid">
         {industries.map((s) => (
@@ -117,7 +117,7 @@ const rings = RADII.map((r, i) => {
       <div class="section-head">
         <p class="eyebrow">Services</p>
         <h2>Three stages, one system.</h2>
-        <p>Each stage makes the next one work harder. Being understood lowers the cost of every ad and event. Fast, human follow-up turns that interest into booked appointments. Start where your biggest gap is.</p>
+        <p>Each stage makes the next one work harder. Being understood gives every ad and event something solid to stand on. Fast, human follow-up helps that interest become a booked appointment. Start where your biggest gap is.</p>
       </div>
       <ServiceStages />
     </div>
@@ -136,7 +136,7 @@ const rings = RADII.map((r, i) => {
         </div>
         <div>
           <h3>Measured by appointments</h3>
-          <p>Clicks and rankings only matter if they lead to conversations. We track every campaign to booked and held appointments, then to revenue.</p>
+          <p>Clicks and rankings only matter if they lead to conversations. We set up tracking from first click to booked and held appointment, and to revenue where your systems allow it.</p>
         </div>
         <div>
           <h3>Ready for regulated industries</h3>
@@ -144,7 +144,7 @@ const rings = RADII.map((r, i) => {
         </div>
         <div>
           <h3>Marketer who builds</h3>
-          <p>With a full stack development background, we build the pages, automations and tools ourselves instead of handing them off.</p>
+          <p>Our founder holds a full stack web development certificate, so we build the pages, automations and tools ourselves instead of handing them off.</p>
         </div>
       </div>
     </div>

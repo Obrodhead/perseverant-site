@@ -3,6 +3,8 @@ title: Google is moving Local Services Ads into Performance Max. What should ser
 description: What the Local Services Ads move to Performance Max changes, who goes first, and why your intake and your own demand matter more than ever.
 answer: Google is moving Local Services Ads into a pay-per-lead version of Performance Max inside Google Ads. You still pay per lead, but manual bidding ends, budgets become daily and old performance reports don't carry over. Home services went first in August 2026; other categories follow through 2027. Save your data now, answer every lead fast and build demand Google doesn't control.
 published: 2026-10-16
+updated: 2026-12-29
+guide: home-improvement
 tags: [Local Services Ads, Google Ads, lead generation, home improvement, law firms]
 faqs:
   - q: Will I still pay per lead after the move to Performance Max?

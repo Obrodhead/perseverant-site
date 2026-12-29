@@ -8,7 +8,7 @@ label: Custom tools
 stage: follow-through
 pairsWith: [marketing-automation, ai-search-visibility, paid-social]
 status: active
-updated: 2026-10-14
+updated: 2026-12-29
 deliverables:
   - Workflow review to find manual work worth automating
   - Custom web apps and scripts
@@ -22,5 +22,5 @@ faqs:
 
 ## Built by a marketer who codes
 
-Most marketing firms hand technical work to someone else. We design and build the tool
+We design and build the tool
 ourselves, which keeps the solution tied to the marketing problem it is meant to solve.

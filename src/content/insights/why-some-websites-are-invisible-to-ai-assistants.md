@@ -3,6 +3,7 @@ title: Why Some Business Websites Are Invisible to ChatGPT and Claude
 description: Many AI crawlers read only raw HTML and skip JavaScript. Here's how to check whether AI assistants can see your website.
 answer: Crawlers from OpenAI, Anthropic and Perplexity read only the HTML your server sends and do not run JavaScript. If your website loads its main content with scripts, those AI assistants may see little or nothing, even when the page looks complete in a browser and ranks in Google. Serving content as finished HTML fixes it.
 published: 2026-10-14
+updated: 2026-12-29
 featured: true
 tags: [AI search, technical SEO]
 faqs:
@@ -42,5 +43,10 @@ are exactly the pages an AI assistant would quote when someone asks who to hire 
 4. **Add schema markup.** Structured data tells crawlers who your business is, who your people
    are and what you offer, in a format they don't have to interpret.
 
-This site follows all four. Every page is delivered as finished HTML with no client-side
-JavaScript.
+This site follows all four. Every word on this page arrives as finished HTML. The only script here is
+Google Analytics, which counts visits and doesn't load any content.
+
+## Sources
+
+- Vercel, [The rise of the AI crawler](https://vercel.com/blog/the-rise-of-the-ai-crawler), December 17, 2024.
+- OpenAI, [crawler documentation](https://developers.openai.com/docs/bots).

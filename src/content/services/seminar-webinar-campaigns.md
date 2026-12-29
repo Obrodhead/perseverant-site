@@ -8,7 +8,7 @@ label: Events
 stage: reach
 pairsWith: [paid-social, marketing-automation, ai-search-visibility]
 status: active
-updated: 2026-10-14
+updated: 2026-12-29
 deliverables:
   - Topic and offer development
   - Registration pages and confirmation flow
@@ -17,9 +17,9 @@ deliverables:
   - Post-event follow-up that books appointments
 faqs:
   - q: Are in-person seminars or webinars better?
-    a: It depends on your market and audience. In-person events often build trust faster with local and older audiences. Webinars cost less per attendee and reach a wider area. Many businesses run both and compare cost per booked appointment.
+    a: It depends on your market and audience. In person, people can meet your expert and ask questions face to face. Webinars drop the venue and travel, and reach a wider area. If you can, try both and compare cost per booked appointment.
   - q: How do you improve attendance?
-    a: Most of the gap between registrations and attendees closes with a well-timed reminder sequence across email and text, plus a clear reason to show up live.
+    a: Start with a clear reason to show up live, then send reminders. ON24, a webinar platform, advises reminders one week, one day and 15 minutes before (November 2025). Some no-shows are normal. ON24's 2025 data, mostly large B2B webinars, showed about 60% of registrants attending.
 ---
 
 ## Where event campaigns pay off
@@ -30,6 +30,6 @@ seminar. They turn a cold prospect into someone who has already met you.
 
 ## Where most event campaigns break
 
-Filling registrations is the easy part. The money is lost between registration and the
+Filling registrations is only the start. People drop off between registration and the
 event, and again between the event and the first appointment. We build the reminder and
 follow-up steps with as much care as the ads.

@@ -3,6 +3,7 @@ title: Is Google charging you for calls you never answered?
 description: Since October 1, 2026, Local Services Ads bill missed calls over 20 seconds, voicemail included. What changed and what to fix this week.
 answer: "Since October 1, 2026, Google charges Local Services Ads advertisers for many missed calls. An unanswered call during business hours is billed as a lead if the caller stays on the line more than 20 seconds, and a call that reaches voicemail counts too. The fix isn't a bid change. It's matching your listed hours to staffed hours and answering fast."
 published: 2026-10-23
+updated: 2026-12-29
 tags: [Local Services Ads, Google Ads, speed to lead, home improvement, law firms]
 guide: home-improvement
 faqs:
@@ -34,7 +35,7 @@ Ring time alone doesn't trigger a charge on calls you do answer. Those are judge
 
 ## Does a call that reaches voicemail count?
 
-Yes. This is the detail most coverage missed.
+Yes. This detail is easy to miss.
 
 Google's help page says a call that reaches your voicemail or an automated greeting during business hours, without asking the caller to press a key, is treated as connected. If the caller stays on more than 20 seconds, it's charged. Leaving a message doesn't matter either way.
 
@@ -68,7 +69,7 @@ Because Google just priced in something good operators already knew.
 
 Google told advertisers the change is about meeting customer expectations while "rewarding businesses that provide excellent responsiveness," as TechWyse reported. That lines up with what Google already says about ranking. As we covered when [Local Services Ads started moving into Performance Max](/insights/local-services-ads-moving-to-performance-max/), Google lists responsiveness as a ranking factor and says missed calls can hurt it.
 
-Put those together. A missed call now costs you the fee, the job and some of your ranking. An answered call earns all three back.
+Put those together. A missed call can now cost you the fee, the job and some of your ranking. An answered call gives you a fair shot at the job you're paying for.
 
 The person searching "roof leak repair near me" or "car accident lawyer" usually has a problem today. They tap the first good option. If it rings out or hits a recording, they tap the next one. That was true before October 1. The difference now is that you get an invoice for it.
 

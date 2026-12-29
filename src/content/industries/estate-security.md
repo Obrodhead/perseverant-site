@@ -2,7 +2,7 @@
 title: Lead Generation for Estate Security and Safe Room Firms
 label: Estate security
 summary: "Lead generation for estate security firms, safe room builders and home hardening specialists. Discreet, built for AI search, measured in booked assessments."
-answer: "Perseverant Digital helps estate security firms, safe room builders and residential hardening specialists earn quiet, qualified inquiries from high-value households. We publish clear answers that AI assistants and search engines can cite. We build referral paths with architects, builders, estate managers and luxury agents. Every inquiry gets a fast, human reply. We measure success in booked assessments, not clicks."
+answer: "Perseverant Digital helps estate security firms, safe room builders and residential hardening specialists earn quiet, qualified inquiries from private households. We publish clear answers that AI assistants and search engines can cite. We build referral paths with architects, builders, estate managers and luxury agents. Every inquiry gets a fast, human reply. We measure success in booked assessments, not clicks."
 examples:
   - Residential security assessments
   - Estate security design and integration
@@ -13,7 +13,7 @@ examples:
 services: [ai-search-visibility, seo, seminar-webinar-campaigns, marketing-automation, custom-tools, paid-social]
 order: 6
 status: active
-updated: 2026-10-15
+updated: 2026-12-29
 faqs:
   - q: How do you market a business whose clients want privacy?
     a: Most buyers never post about their security, and most providers prefer it that way. We publish plain educational answers about assessments, safe rooms and hardening, and build referral paths with architects, builders, estate managers, CPAs and luxury agents. We never publish client names, addresses or project details.
@@ -24,11 +24,12 @@ faqs:
 ## Why this work runs on trust and discretion
 
 A single engagement can include an assessment, design work, a safe room and ongoing protection,
-and the relationship often lasts as long as the family owns the home. Demand has grown. ASIS
+and the relationship often lasts as long as the family owns the home. Interest in personal security
+is growing at large companies. ASIS
 International reported in April 2025 that the share of S&P 500 companies providing a security
 benefit to a named executive rose to 31.3% in fiscal 2024, up from 24.5% the year before
 ([ASIS, April 30, 2025](https://www.asisonline.org/security-management-magazine/latest-news/today-in-security/2025/april/enterprise-ep-spending/)).
-Many of the boutique firms that do this work well are still found almost entirely by word of mouth.
+That figure covers executives, not every household, but the questions are similar.
 
 ## Buyers search to understand, not just to find
 

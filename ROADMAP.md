@@ -2,19 +2,22 @@
 
 What's next for perseverantdigital.com. Claude: read this first, work from the top, and move items to Done with the date when finished.
 
+## Sprint: December 29, 2026 to January 19, 2027 (15 leads, 5 warm conversations)
+- [ ] Rework `/services/custom-tools/` into the page the Meta campaign lands on: "keep the way you work, fix the part that slows you down." Add a lead form (it has none) and labeled example fixes, no invented results
+- [ ] Test every lead form before any ad spend
+
 ## Before sharing the site
 - [ ] Submit one test lead per form type (guide, call, contact) and confirm the email arrives with form and page
 - [ ] Add Owen's personal LinkedIn URL to `founder.sameAs` and the company LinkedIn page to `sameAs` in `src/site.config.ts`
 - [ ] Add a booking link (`bookingUrl`) so "Book a call" buttons appear
 - [ ] Confirm the founder name display ("Owen Brodhead") and remove its TODO
 - [ ] Owen reviews the About page copy for voice
-- [ ] Shorten the homepage meta description (365 chars; add a separate SEO description under 160 in `src/site.config.ts`)
 - [ ] Add shorter title tags (~60 chars) for the homepage, insights and industry pages; keep full question titles as H1s
 - [ ] Strengthen the About title and the Contact meta description
-- [ ] Add a social share image (Open Graph) so links preview well on LinkedIn and texts
 - [ ] Finish Microsoft 365 email DNS records in Cloudflare (MX, SPF, autodiscover, DKIM) and update DMARC
 
 ## Launch
+- [ ] GA4: mark `/thanks/` views as a key event, and `/guides/*` views too (guide forms redirect to the guide, not `/thanks/`). Filter out internal visits
 - [ ] Verify the site in Google Search Console; submit `/sitemap-index.xml`
 - [ ] Verify in Bing Webmaster Tools (feeds Copilot and other AI products); submit the sitemap
 - [ ] Turn on Cloudflare Web Analytics (free, no cookie banner needed)
@@ -22,6 +25,8 @@ What's next for perseverantdigital.com. Claude: read this first, work from the t
 - [ ] Create a Google Business Profile for Perseverant Digital (service-area business) with matching name and description
 
 ## Content engine
+- [ ] Owen reviews the draft `can-a-service-business-claim-its-listing-in-chatgpt.md` and confirms OpenAI's live help page still matches; then set `draft: false` and the publish date
+- [ ] Next posts: what an Angi lead costs per booked job (worksheet); Ohio senior care ChatGPT citation study (after round 2); what a referral-site move-in costs a community; why staffing sites attract candidates, not employers
 - [ ] Publish two question-led insights per month, rotating across the seven industries. Favor evergreen fundamentals that answer a question nobody has answered well; keep platform news (Google Ads, LSA changes) occasional and unfeatured
 - [ ] Owen reviews the Nov 18 copy pass for voice: About opener, SEO page Search Essence section, Paid Social rewrite, stage 2 name ("Go where they are") and the five deepened industry pages
 - [ ] Owen reviews the three stage names and one-line descriptions in `src/lib/stages.ts` for voice
@@ -47,6 +52,7 @@ What's next for perseverantdigital.com. Claude: read this first, work from the t
 - [ ] Redirect perseverent.com to perseverantdigital.com if it isn't refunded
 
 ## Done
+- 2026-12-29: Authority pass. Removed or softened claims we can't back up across services, industries, About and insights (AI citation promises, unsourced "most businesses" lines, SEO timelines, implied Palm Beach client base). Corrected two footer quotes (Thoreau is from The Succession of Forest Trees, 1860; Aurelius 10.16 now matches Long). Corrected the "no client-side JavaScript" claim (Google Analytics is a script). Rewrote the cost-per-appointment insight with labeled example math and a source. Homepage meta description is now 152 characters; added a social share image; the Performance Max insight ends with the home improvement guide form
 - 2026-11-18: Essence pass. Removed "a single client is worth a great deal" and "high-value" framing (About, AI search, SEO, llms.txt, insights index). SEO page gains a Search Essence Optimization section and FAQ (URL and title unchanged). Stage 2 renamed from "Meet them in the middle" to "Go where they are", so that phrase stays with Search Essence. Paid Social rewritten around grassroots first, paid media as the sharpener; dropped the unverifiable "patterns in top-performing campaigns" claim; added LinkedIn for B2B. Law, elective healthcare, home improvement, senior living and recruiting pages deepened with cited facts from docs/research/guide-spec.md. Insights get a `featured` flag; homepage shows evergreen posts first. `_headers` now sets UTF-8 on llms.txt, llms-full.txt and robots.txt (llms-full.txt was rendering the em dash as mojibake)
 - 2026-10-23: Published insight: Is Google charging you for calls you never answered? (Local Services Ads missed-call billing since October 1, 2026: 20-second rule, voicemail counts, hours from Google Business Profile, 15-day follow-up window, 30-day automated credits, seven-step fix list; sources: Google Local Services Help, Search Engine Roundtable, PPC Land, TechWyse). Ends with the home improvement guide; links to the Performance Max and cost-per-appointment insights
 - 2026-10-20: Lead path tracking at the edge: the Worker records landing page, source, UTM/ad click ids and recent pages in two first-party cookies and adds them as hidden fields to every lead form, so each lead email shows the path to the form (no client JavaScript)

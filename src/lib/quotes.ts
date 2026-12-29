@@ -6,9 +6,9 @@ export type Quote = { text: string; author: string; source: string };
 
 export const quotes = {
   seed: {
-    text: 'I have great faith in a seed. Convince me that you have a seed there, and I am prepared to expect wonders.',
+    text: 'I have great faith in a seed … Convince me that you have a seed there, and I am prepared to expect wonders.',
     author: 'Henry David Thoreau',
-    source: 'The Dispersion of Seeds',
+    source: 'The Succession of Forest Trees, 1860',
   },
   see: {
     text: 'The question is not what you look at, but what you see.',
@@ -31,7 +31,7 @@ export const quotes = {
     source: 'Meditations 7.59',
   },
   beSuch: {
-    text: 'No longer talk about the kind of man that a good man ought to be, but be such.',
+    text: 'No longer talk at all about the kind of man that a good man ought to be, but be such.',
     author: 'Marcus Aurelius',
     source: 'Meditations 10.16',
   },
