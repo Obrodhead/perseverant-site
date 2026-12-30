@@ -15,7 +15,7 @@ What's next for perseverantdigital.com. Claude: read this first, work from the t
 - [ ] Finish Microsoft 365 email DNS records in Cloudflare (MX, SPF, autodiscover, DKIM) and update DMARC
 
 ## Launch
-- [ ] Verify the site in Google Search Console; submit `/sitemap-index.xml`
+- [x] Verify the site in Google Search Console; submit `/sitemap-index.xml` (December 29, 2026)
 - [ ] Verify in Bing Webmaster Tools (feeds Copilot and other AI products); submit the sitemap
 - [ ] Turn on Cloudflare Web Analytics (free, no cookie banner needed)
 - [ ] Run Google's Rich Results Test on the home, a service, an industry and an article page
