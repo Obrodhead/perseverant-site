@@ -33,7 +33,7 @@ are exactly the pages an AI assistant would quote when someone asks who to hire 
 
 1. **Check the source.** View the raw page source for your homepage, a service page and a
    team bio. Search for a sentence you can see on screen. If it isn't there, it's loaded by
-   script.
+   script. Our free website grader, [Load In Time](https://loadintime.com/), checks this for you.
 2. **Serve important content as HTML.** Server-side rendering or a static site generator puts
    the full text in the first response.
 3. **Allow AI crawlers in robots.txt.** Some security plugins and hosting defaults block them.

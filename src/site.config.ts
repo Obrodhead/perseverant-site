@@ -26,7 +26,7 @@ export const site = {
   sameAs: [
     // TODO: add the company LinkedIn page and any directory profiles
   ] as string[],
-  // Our free website grader. Linked from the footer, llms.txt and the search service pages.
+  // Our free website grader. Linked from the menu, footer, homepage, llms.txt and the search service pages.
   graderUrl: 'https://loadintime.com/',
   founder: {
     name: 'Owen Brodhead', // TODO: confirm how you want your name to appear
@@ -45,4 +45,5 @@ export const nav = [
   { href: '/insights/', label: 'Insights' },
   { href: '/about/', label: 'About' },
   { href: '/contact/', label: 'Contact' },
+  { href: site.graderUrl, label: 'Free Website Grader' },
 ];
