@@ -37,5 +37,8 @@ my roof needs replacing after a storm" rather than "roofer near me." Each questi
 with a direct answer up top, the reasoning below it, and schema that tells machines exactly
 who wrote it and what it covers.
 
+To check your own site, [grade it free on Load In Time](https://loadintime.com/), our website grader. It
+shows whether AI crawlers can read your pages and whether those pages answer questions clearly.
+
 Then we work on signals outside your site: consistent business profiles, directory listings,
 reviews and mentions on publications your customers read.

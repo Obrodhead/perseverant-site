@@ -48,6 +48,7 @@ export const GET: APIRoute = async () => {
     '',
     `- [About](${site.url}/about/): Founder background and the story behind the name`,
     `- [Contact](${site.url}/contact/): How to reach ${site.name}`,
+    `- [Load In Time](${site.graderUrl}): Free website grader for speed, SEO and AI search readiness`,
     '',
     '## Optional',
     '',

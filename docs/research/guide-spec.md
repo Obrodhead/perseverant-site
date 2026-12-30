@@ -1,6 +1,6 @@
 # Lead magnet guide spec (shared by all six guides)
 
-Perseverant Digital (perseverantdigital.com) is a Cleveland-based lead generation firm for high-value service
+Perseverant Digital (perseverantdigital.com) is a Cleveland-based marketing agency for high-value service
 businesses: law firms (PI, estate planning, family law, mass torts, criminal defense), elective healthcare
 (implants, ortho, plastic surgery, med spa, LASIK), home improvement (roofing, remodeling, HVAC, solar, windows),
 senior living and home care, recruiting and staffing (employer-side B2B), and estate security / safe room firms.

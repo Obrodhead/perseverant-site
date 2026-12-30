@@ -30,6 +30,9 @@ Most service business websites lose prospects to three problems: pages search en
 struggle to read, a thin local presence, and generic content that answers nobody's real
 question. We fix them in that order, because content cannot rank on a site Google cannot crawl.
 
+Want to see where your site stands first? [Grade it free on Load In Time](https://loadintime.com/), our
+website grader. Enter your address and it checks your speed, your SEO and how ready you are for AI search.
+
 ## Search Essence Optimization
 
 We think about SEO a little differently. Your clients aren't just searching to find you. They're
