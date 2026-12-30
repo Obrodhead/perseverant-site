@@ -22,6 +22,7 @@ What's next for perseverantdigital.com. Claude: read this first, work from the t
 - [ ] Create a Google Business Profile for Perseverant Digital (service-area business) with matching name and description
 
 ## Content engine
+- [ ] Owen reviews the draft insight "What can a free website grader actually tell you?" (branch `claude/website-grader-insight`); set `published` to the go-live date, then merge
 - [ ] Next posts: what an Angi lead costs per booked job (worksheet); Ohio senior care ChatGPT citation study (after round 2); what a referral-site move-in costs a community; why staffing sites attract candidates, not employers
 - [ ] Publish one question-led insight per week (Owen, December 29, 2026: "one a week for now"). A draft is ready each Tuesday and goes live only after Owen's OK. Rotate across the seven industries. Favor evergreen fundamentals that answer a question nobody has answered well; keep platform news (Google Ads, LSA changes) occasional and unfeatured
 - [ ] Owen reviews the Nov 18 copy pass for voice: About opener, SEO page Search Essence section, Paid Social rewrite, stage 2 name ("Go where they are") and the five deepened industry pages
